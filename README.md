@@ -1,5 +1,5 @@
 
-**TutorialsNinja Register Account Manual Testing Project++
+**TutorialsNinja Register Account Manual Testing Project**
 
   **Project Overview**
 
@@ -99,7 +99,7 @@ These areas may be covered in later testing cycles.
 
 **Folder Structure**
 
-
+```text
 tutorialsninja-register-account-testing-project/
 │
 ├── 00-project-overview/
@@ -149,6 +149,8 @@ tutorialsninja-register-account-testing-project/
 │
 └── 11-next-modules-backlog/
     └── next-modules-backlog.md
+```
+
 
 
 
