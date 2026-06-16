@@ -1,0 +1,11 @@
+Test Case ID,Evidence Purpose,Evidence File Name,Evidence Type,Status
+TC_REG_001,Verify that a new user can register successfully using valid mandatory details,TC_REG_001_successful-registration.png,Screenshot evidence,Available
+TC_REG_002,Verify that the Register Account page loads from the My Account menu,TC_REG_002_register-page-loaded.png,Screenshot evidence,Available
+TC_REG_003,Verify validation messages when the Register Account form is submitted blank,TC_REG_003_blank-fields-validation.png,Screenshot evidence,Available
+TC_REG_004,Verify warning when Password and Confirm Password do not match,TC_REG_004_password-mismatch-warning.png,Screenshot evidence,Available
+TC_REG_005,Verify warning when Privacy Policy is not accepted,TC_REG_005_privacy-policy-warning.png,Screenshot evidence,Available
+TC_REG_006,Verify warning when password is below the minimum required length,TC_REG_006_password-minimum-length-warning.png,Screenshot evidence,Available
+TC_REG_007,Verify warning when an already registered email address is used,TC_REG_007_duplicate-email-warning.png,Screenshot evidence,Available
+TC_REG_008,Verify browser validation when email is missing the @ symbol,TC_REG_008_invalid-email-missing-at-symbol.png,Screenshot evidence,Available
+TC_REG_009,Verify browser validation for invalid email format,TC_REG_009_invalid-email-browser-validation.png,Screenshot evidence,Available
+TC_REG_010,Verify that Newsletter default option is visible on the Register form,TC_REG_010_newsletter-default-no.png,Screenshot evidence,Available
