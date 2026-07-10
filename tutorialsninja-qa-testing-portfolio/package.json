@@ -1,0 +1,20 @@
+{
+  "name": "tutorialsninja-qa-testing-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Combined manual and Playwright QA portfolio for TutorialsNinja Register and Login modules.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed --workers=1",
+    "test:register": "playwright test automation/tests/register.spec.js --headed --workers=1",
+    "test:login": "playwright test automation/tests/login.spec.js --headed --workers=1",
+    "test:list": "playwright test --list",
+    "report": "playwright show-report",
+    "collect:videos": "node scripts/collect-videos.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "dotenv": "17.4.2"
+  }
+}

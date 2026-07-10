@@ -1,0 +1,76 @@
+﻿Test Case ID,Scenario ID,Module,Requirement ID,Test Case Title,Preconditions,Test Steps,Test Data,Expected Result,Actual Result,Status,Priority,Severity,Execution Date,Tester,Evidence / Comments
+TC_REG_001,TS_REG_002,Register,N/A,Verify that a new user can register successfully using valid mandatory details,User is on the Register Account page. The email address has not been used before.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Enter valid values in all mandatory fields.
+4. Tick the Privacy Policy checkbox.
+5. Click Continue.
+6. Verify that the Account Success page is displayed.","First Name: Daniel
+Last Name: Morgan
+Email: test.user@example.com
+Telephone: 07ValidPass123!780
+Password: ValidPass123!
+Confirm Password: ValidPass123!
+Newsletter: No
+Privacy Policy: Ticked",Account should be created successfully and the Account Success page should be displayed.,Account was created successfully and the Account Success page was displayed.,Pass,P1,High,16-Jun-26,Alex Fatogun,Evidence: TC_REG_001_successful-registration.png
+TC_REG_002,TS_REG_001,Register,N/A,Verify that the Register Account page loads from the My Account menu,The TutorialsNinja demo site is accessible.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Verify that the Register Account page is displayed with personal details, password, newsletter and Privacy Policy sections.",Navigation source: My Account > Register,Register Account page should load and display all visible form sections.,Register Account page loaded with visible form sections and right-side account menu.,Pass,P1,Medium,16-Jun-26,Alex Fatogun,Evidence: TC_REG_002_register-page-loaded.png
+TC_REG_003,TS_REG_003,Register,N/A,Verify validation messages when the Register Account form is submitted blank,User is on the Register Account page.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Leave all mandatory fields blank.
+4. Leave the Privacy Policy checkbox unticked.
+5. Click Continue.","First Name: Blank
+Last Name: Blank
+Email: Blank
+Telephone: Blank
+Password: Blank
+Confirm Password: Blank
+Privacy Policy: Unticked","Account should not be created. Validation messages should be shown for First Name, Last Name, E-Mail, Telephone, Password and Privacy Policy.",Account was not created. Required-field validation messages and Privacy Policy warning were displayed.,Pass,P1,High,16-Jun-26,Alex Fatogun,Evidence: TC_REG_003_blank-fields-validation.png
+TC_REG_004,TS_REG_004,Register,N/A,Verify warning when Password and Confirm Password do not match,User is on the Register Account page. A unique email address is used.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Enter valid personal details.
+4. Enter different values in Password and Confirm Password.
+5. Tick Privacy Policy.
+6. Click Continue.","Password: ValidPass123!
+Confirm Password: DifferentPass456!
+Privacy Policy: Ticked",Account should not be created. A password confirmation mismatch warning should be displayed.,"Account was not created. The message ""Password confirmation does not match password!"" was displayed.",Pass,P1,Medium,16-Jun-26,Alex Fatogun,Evidence: TC_REG_004_password-mismatch-warning.png
+TC_REG_005,TS_REG_003,Register,N/A,Verify warning when Privacy Policy is not accepted,User is on the Register Account page. Valid registration data is entered.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Enter valid values in the mandatory fields.
+4. Leave the Privacy Policy checkbox unticked.
+5. Click Continue.","Valid personal details and password
+Privacy Policy: Unticked",Account should not be created. Privacy Policy warning should be displayed.,"Account was not created. The message ""Warning: You must agree to the Privacy Policy!"" was displayed.",Pass,P1,High,16-Jun-26,Alex Fatogun,Evidence: TC_REG_005_privacy-policy-warning.png
+TC_REG_006,TS_REG_004,Register,N/A,Verify warning when password is below the minimum required length,User is on the Register Account page. Valid personal details are entered.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Enter valid personal details.
+4. Enter a password below the minimum length.
+5. Enter the same value in Confirm Password.
+6. Tick Privacy Policy.
+7. Click Continue.","Password: 123
+Confirm Password: 123
+Privacy Policy: Ticked",Account should not be created. Password length warning should be displayed.,"Account was not created. The message ""Password must be between 4 and 20 characters!"" was displayed.",Pass,P2,Medium,16-Jun-26,Alex Fatogun,Evidence: TC_REG_006_password-minimum-length-warning.png
+TC_REG_007,TS_REG_005,Register,N/A,Verify warning when an already registered email address is used,A user account already exists with the email address used in the test.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Enter valid personal details using an already registered email address.
+4. Enter matching valid password values.
+5. Tick Privacy Policy.
+6. Click Continue.","Email: already registered email address
+Other fields: Valid",Account should not be created. Duplicate email warning should be displayed.,"Account was not created. The message ""Warning: E-Mail Address is already registered!"" was displayed.",Pass,P1,Medium,16-Jun-26,Alex Fatogun,Evidence: TC_REG_007_duplicate-email-warning.png
+TC_REG_008,TS_REG_005,Register,N/A,Verify browser validation when email is missing the @ symbol,User is on the Register Account page.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Enter personal details.
+4. Enter an email value without the @ symbol.
+5. Tick Privacy Policy.
+6. Click Continue.","Email: invalid.email.example.com
+Other fields: Valid",Account should not be created. The browser should display email-format validation.,Account was not created. Browser validation indicated that the @ symbol was missing.,Pass,P1,Medium,16-Jun-26,Alex Fatogun,Evidence: TC_REG_008_invalid-email-missing-at-symbol.png
+TC_REG_009,TS_REG_005,Register,N/A,Verify browser validation for invalid email format,User is on the Register Account page.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Enter personal details.
+4. Enter an invalid email value.
+5. Tick Privacy Policy.
+6. Click Continue.","Email: invalid.email.example.com
+Other fields: Valid",Account should not be created. Browser or application validation should indicate invalid email format.,Account was not created. Browser validation displayed an invalid email-format message.,Pass,P1,Medium,16-Jun-26,Alex Fatogun,Evidence: TC_REG_009_invalid-email-browser-validation.png
+TC_REG_010,TS_REG_006,Register,N/A,Verify that Newsletter default option is visible on the Register form,User is on the Register Account page.,"1. Click the My Account dropdown menu.
+2. Select the Register option.
+3. Locate the Newsletter section.
+4. Confirm that Yes and No radio options are visible and identify the selected default option.",Newsletter section: Yes / No radio buttons,Newsletter Yes and No options should be visible. The selected default option should be identifiable.,Newsletter options were visible and the No option appeared selected by default.,Pass,P3,Low,16-Jun-26,Alex Fatogun,Evidence: TC_REG_010_newsletter-default-no.png

@@ -1,9 +1,0 @@
-Module Code,Module / Feature,Next Work Required,Status
-LOGIN,Login module,Create and execute login test scenarios and test cases,Next
-LOGOUT,Logout module,Create and execute logout/session test cases,Next
-FPWD,Forgotten Password,Validate password reset request behaviour,Next
-SEARCH,Search module,"Test valid, invalid, partial and blank searches",Planned
-PDP,Product Display Page,"Test product details, image, price and actions",Planned
-CART,Shopping Cart,"Test add, update, remove and cart totals",Planned
-CHECKOUT,Checkout,Test available checkout flow and required-field validation,Planned
-CONTACT,Contact Us,Test enquiry form and contact details,Planned

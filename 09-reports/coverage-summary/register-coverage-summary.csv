@@ -1,7 +1,0 @@
-Scenario ID,Scenario Area,Linked Test Cases,Test Case Count,Coverage Status,Result
-TS_REG_001,Register page access,"TC_REG_002, TC_REG_010",2,Completed,Pass
-TS_REG_002,Successful account registration,TC_REG_001,1,Completed,Pass
-TS_REG_003,Mandatory field validation,"TC_REG_003, TC_REG_005",2,Completed,Pass
-TS_REG_004,Password validation,"TC_REG_004, TC_REG_006",2,Completed,Pass
-TS_REG_005,Email validation,"TC_REG_007, TC_REG_008, TC_REG_009",3,Completed,Pass
-TS_REG_006,Newsletter default option,TC_REG_010,1,Completed,Pass
