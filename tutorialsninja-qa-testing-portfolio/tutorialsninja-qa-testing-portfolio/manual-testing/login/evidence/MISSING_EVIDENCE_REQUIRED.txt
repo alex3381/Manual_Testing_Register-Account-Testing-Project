@@ -1,4 +1,0 @@
-Evidence still required:
-TC_LOGIN_015_session_persistence_check.png
-TC_LOGIN_017_session_timeout_result.png
-TC_LOGIN_018_new_customer_continue_register_page.png

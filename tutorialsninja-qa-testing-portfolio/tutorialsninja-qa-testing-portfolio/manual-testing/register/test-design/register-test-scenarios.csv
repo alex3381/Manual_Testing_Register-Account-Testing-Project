@@ -1,7 +1,0 @@
-Scenario ID,Module,Scenario Area,Scenario Description,Priority,Risk,Linked Test Cases,Status
-TS_REG_001,Register,Register page access,Verify that the Register Account page and key form sections are available for testing.,P1,High,"TC_REG_002, TC_REG_010",Completed
-TS_REG_002,Register,Successful account registration,Verify that a new customer account can be created using valid registration data.,P1,High,TC_REG_001,Completed
-TS_REG_003,Register,Mandatory field validation,Verify that required-field validation is displayed when mandatory data or Privacy Policy agreement is missing.,P1,High,"TC_REG_003, TC_REG_005",Completed
-TS_REG_004,Register,Password validation,Verify that password rules and password confirmation validation are enforced.,P1,Medium,"TC_REG_004, TC_REG_006",Completed
-TS_REG_005,Register,Email validation,Verify that duplicate and invalid email addresses are rejected during account registration.,P1,Medium,"TC_REG_007, TC_REG_008, TC_REG_009",Completed
-TS_REG_006,Register,Newsletter default option,Verify the visible default Newsletter selection on the Register form.,P3,Low,TC_REG_010,Completed

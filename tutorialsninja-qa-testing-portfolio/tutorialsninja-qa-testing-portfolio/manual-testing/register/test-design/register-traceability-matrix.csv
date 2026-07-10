@@ -1,7 +1,0 @@
-Scenario ID,Scenario Area,Linked Test Cases,Module,Priority,Execution Status,Notes
-TS_REG_001,Register page access,"TC_REG_002, TC_REG_010",Register Account,P1,Completed,Evidence captured in Register Cycle 01
-TS_REG_002,Successful account registration,TC_REG_001,Register Account,P1,Completed,Evidence captured in Register Cycle 01
-TS_REG_003,Mandatory field validation,"TC_REG_003, TC_REG_005",Register Account,P1,Completed,Evidence captured in Register Cycle 01
-TS_REG_004,Password validation,"TC_REG_004, TC_REG_006",Register Account,P1,Completed,Evidence captured in Register Cycle 01
-TS_REG_005,Email validation,"TC_REG_007, TC_REG_008, TC_REG_009",Register Account,P1,Completed,Evidence captured in Register Cycle 01
-TS_REG_006,Newsletter default option,TC_REG_010,Register Account,P3,Completed,Evidence captured in Register Cycle 01
